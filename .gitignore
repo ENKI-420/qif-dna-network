@@ -1,0 +1,44 @@
+# Virtual environments
+.bio_engine/
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.so
+*.whl
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+.next/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Project specific
+consciousness_state.json
+nonlocal_state.json
+omega_state.json
+evolution_log.json
+*.log
+logs/
+pids/
+FossilRecord/
+Extracted_qBytes/
+
+# Observation data (too large)
+AURA_Observe/obs_*.json
+
+# Environment
+.env
+.env.local
